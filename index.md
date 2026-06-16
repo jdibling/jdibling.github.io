@@ -84,8 +84,3 @@ That question has always had an answer. The answer requires engineering discipli
 The algorithm that will kill us will not be malicious. It will not be sentient. It will be a race condition, or a missing circuit breaker, or a deployment script with no error handling, shipped by someone who was vibing when they should have been engineering, at a company that fired the people who would have caught it, funded by money that was never going to be in the blast radius anyway.
 
 We have been warned. The question is whether anyone with the power to act is paying attention.
-
-
-```yaml
-   theme: jekyll-theme-minimal
-```
